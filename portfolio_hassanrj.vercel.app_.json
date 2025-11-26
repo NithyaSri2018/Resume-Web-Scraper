@@ -1,0 +1,65 @@
+{
+  "name": "Hassan RJ",
+  "about": "I'm a passionate Full Stack Developer and AI Developer from Karachi, Pakistan, with expertise in building modern web applications and AI assistants. I'm currently studying at GIAIC (Governor Initiative Artificial Intelligence & Computing), where I began my coding journey in 2023. At GIAIC, I quickly distinguished myself among 700+ students by winning a coding competition, which led to my promotion to Senior Student. In September 2024, I was further recognized for my progress and contributions, earning the position of Leader Student. I regularly help fellow students troubleshoot coding problems and errors. My academic journey includes scoring 80% in Quarter 1 (TypeScript) and 92% in Quarter 2 (Next.js and advanced web applications). I'm currently in Quarter 3, focusing on Python and Modern AI development, with the goal of mastering Agentic AI.",
+  "skills": [
+    "HTML/CSS",
+    "95%",
+    "JavaScript",
+    "90%",
+    "TypeScript",
+    "85%",
+    "React",
+    "Next.js",
+    "Python",
+    "75%",
+    "AI Development",
+    "70%",
+    "Node.js",
+    "80%",
+    "Express",
+    "MongoDB",
+    "PostgreSQL",
+    "Tailwind CSS"
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "title": "Haider Chemical Industry",
+      "description": "A professional website for a chemical manufacturing business, showcasing their products and global supply capabilities.",
+      "link": null
+    },
+    {
+      "title": "SHOP.CO - A Modern E-commerce Platform",
+      "description": "A premium e-commerce platform built during a hackathon, featuring a sleek, responsive design and smooth user experience.",
+      "link": "https://github.com/HassanRJ-3108/shopco-hassanrj.git"
+    },
+    {
+      "title": "Reasonable AI",
+      "description": "A smart chatbot powered by Gemini 2.0 Flash, using iterative reasoning to refine responses in multiple steps.",
+      "link": "https://github.com/HassanRJ-3108/Reasonable-AI.git"
+    },
+    {
+      "title": "ShopKaro",
+      "description": "A smooth shopping experience with effortless scrolling, secure COD checkout, and email notifications for order updates.",
+      "link": "https://github.com/hassanrj/shopkaro"
+    },
+    {
+      "title": "Free Resume Builder",
+      "description": "Create professional resumes with customizable templates, instant preview, and free downloads.",
+      "link": "https://github.com/HassanRJ-3108/I-make-a-Full-Stack-Free-Resume-Builder-App.git"
+    },
+    {
+      "title": "Blogafay",
+      "description": "A full-stack blog website with admin controls for post management and an interactive comment system for readers.",
+      "link": "https://github.com/HassanRJ-3108/blog-website-with-admin-control-CRUD.git"
+    }
+  ],
+  "education": [],
+  "contact": {
+    "linkedin": "https://linkedin.com/in/hassanrj",
+    "twitter": "https://twitter.com/hassanrj",
+    "github": "https://github.com/hassanrj-3108",
+    "email": "huzaifa3108hassan@gmail.com",
+    "phone": "At GIAIC, I quickly distinguished myself among 700+ students by winning a coding competition, which led to my promotion to Senior Student. In September 2024, I was further recognized for my progress and contributions, earning the position of Leader Student. I regularly help fellow students troubleshoot coding problems and errors."
+  }
+}
