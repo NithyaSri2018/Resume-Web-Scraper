@@ -13,55 +13,53 @@
 - `GET /portfolio/scrape-portfolio?url=...` — Scrape a portfolio website for structured data.
 
 ## Setup
+
 1. **Clone the repository**
+
 2. **Install dependencies:**
-   ```bash
+```bash
+   # Use Python 3.10 / 3.11 / 3.12
+   python3.10 -m venv venv
+   .\venv\Scripts\activate        # Windows
+   # source venv/bin/activate     # Mac/Linux
+   pip install --upgrade pip
    pip install -r requirements.txt
-   ```
+```
+
 3. **Set environment variables:**
    - `APIFY_API_TOKEN` — Your Apify API token (for LinkedIn scraping)
    - `API_KEY` — Your API key for protected endpoints
-   
-   You can use a `.env` file:
-   ```env
+
+   Create a `.env` file:
+```env
    APIFY_API_TOKEN=your_apify_token_here
    API_KEY=your_api_key_here
-   ```
+```
+
 4. **Run the app:**
-   ```bash
-   uvicorn main:app --reload
-   ```
+```bash
+   python -m uvicorn main:app --reload
+```
 
 ## Example Usage
+
 ### Collect Candidate Data
 ```bash
-<<<<<<< HEAD
-# Replace 'python3.10' with the path to your installed Python 3.10/3.11/3.12
-python3.10 -m venv venv
-.\venv\Scripts\activate
-pip install --upgrade pip
-pip install -r requirements.txt
-=======
 curl -X POST "http://localhost:8000/collect-candidate-data" \
-  -H  "accept: application/json" \
-  -H  "X-API-Key: your_api_key_here" \
+  -H "accept: application/json" \
+  -H "X-API-Key: your_api_key_here" \
   -F "resume_file=@your_resume.pdf"
->>>>>>> 831ebc7777fa68a8a29d96ab18d5cc7ca7b31e24
 ```
 
 ### Scrape LinkedIn Directly
 ```bash
-<<<<<<< HEAD
-python -m uvicorn main:app --reload
-=======
 curl "http://localhost:8000/scrape-linkedin?url=https://www.linkedin.com/in/your-profile/"
->>>>>>> 831ebc7777fa68a8a29d96ab18d5cc7ca7b31e24
 ```
 
 ## Notes
-- For Udemy and other certificate validation, Chrome and ChromeDriver must be installed and compatible.
-- If Selenium fails, the validator will attempt a fallback using requests/BeautifulSoup.
+- Chrome and ChromeDriver must be installed and version-compatible for Udemy certificate validation.
+- If Selenium fails, the validator falls back to requests/BeautifulSoup automatically.
 - All logs are saved in the `logs/` directory.
 
 ## License
-MIT 
+MIT
